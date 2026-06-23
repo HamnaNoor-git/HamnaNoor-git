@@ -7,13 +7,13 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/HamnaNoor-git](https://github.com/HamnaNoor-git)
 
-- 💬 Ask me about **C++, Frontend Development, C++, Problem Solving**
+- 💬 Ask me about **C++, Frontend Development, React, C++, Problem Solving**
 
 - 📫 How to reach me **hamna10106noor@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/hamna noor" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="hamna noor" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/hamna-noor-5452a53ab" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="hamna-noor-5452a53ab" height="30" width="40" /></a>
 <a href="https://www.leetcode.com/hamna_noor" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="hamna_noor" height="30" width="40" /></a>
 </p>
 
